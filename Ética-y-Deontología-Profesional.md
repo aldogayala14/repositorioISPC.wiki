@@ -1,1 +1,6 @@
-Welcome to the repositorioISPC wiki!
+Resolución de caso practico: 
+
+1- Si se cometió una infracción a la hora de subir los datos de los clientes a la web, debido a que subió esta información sin el consentimiento de las personas y ni se había comunicado a la Dirección Nacional de Protección de Datos Personales.
+2 - Al subir la información sin consentimiento y sin haberlo comunicado a la Dirección Nacional de Protección de Datos Personales, pudieron ser vulneradas nuestra Constitución, en el artículo 43 (tercer párrafo) y la Ley de Protección de los Datos Personales (Ley 25.326), que reconocen y garantizan nuestros derechos como titular de datos personales.
+3 - Si fuera uno de los dueño de los perros de los cuales publicaron datos personales, los puedo denunciar en la pagina [Denuncia incumplimiento datos personales](https://www.argentina.gob.ar/servicio/denunciar-incumplimientos-de-la-ley-de-proteccion-de-datos-personales). La denuncia seria en base a que subieron información personal sin mi consentimiento, ARTICULO 5° de la Ley 25.326.
+4 - Los principales responsables de la publicación seria el dueño, por brindar información personal de sus clientes con un tercero y no solicitar el debido consentimiento. Y en segundo lugar al programador, que tendría que tener conocimientos sobre las leyes de protección de datos y tuvo que informar a su cliente sobre las consecuencias que podría conllevar la publicación de esos datos.
